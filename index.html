@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2025諾貝爾生醫獎_免疫調節細胞｜臺北市麗山高中生物科林獻升老師製作</title>
+  <style>
+    :root {
+      --ink: #152033;
+      --muted: #657187;
+      --paper: #fffdf8;
+      --line: #e4ded1;
+      --deep: #1f3a5f;
+      --blue: #2563eb;
+      --teal: #0f766e;
+      --green: #15803d;
+      --amber: #b45309;
+      --rose: #be123c;
+      --violet: #6d28d9;
+      --soft-blue: #eaf1ff;
+      --soft-teal: #e6f6f3;
+      --soft-green: #edf8ee;
+      --soft-amber: #fff5db;
+      --soft-rose: #fff1f2;
+      --shadow: 0 18px 45px rgba(21, 32, 51, 0.13);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", Arial, sans-serif;
+      line-height: 1.75;
+      background:
+        linear-gradient(125deg, rgba(37, 99, 235, 0.10), transparent 30%),
+        linear-gradient(300deg, rgba(15, 118, 110, 0.12), transparent 28%),
+        #f5f1e8;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img, video, audio { display: block; max-width: 100%; }
+
+    .shell {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      border-bottom: 1px solid rgba(228, 222, 209, 0.88);
+      background: rgba(255, 253, 248, 0.93);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      color: var(--deep);
+      font-weight: 900;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+
+    .nav-links a {
+      padding: 8px 12px;
+      border-radius: 8px;
+      color: #334155;
+      font-size: 0.94rem;
+      font-weight: 750;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+      background: var(--soft-blue);
+    }
+
+    header { padding: 54px 0 34px; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(330px, 0.95fr);
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    .hero-copy {
+      padding: 46px;
+      border-radius: 8px;
+      color: white;
+      background:
+        linear-gradient(135deg, rgba(31, 58, 95, 0.97), rgba(15, 118, 110, 0.88)),
+        radial-gradient(circle at 90% 10%, rgba(190, 18, 60, 0.45), transparent 36%);
+      box-shadow: var(--shadow);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      padding: 6px 10px;
+      border: 1px solid rgba(255, 255, 255, 0.42);
+      border-radius: 999px;
+      color: #dbeafe;
+      font-size: 0.9rem;
+      font-weight: 850;
+    }
+
+    h1 {
+      margin: 22px 0 16px;
+      font-size: clamp(2.15rem, 5vw, 4.75rem);
+      line-height: 1.06;
+      letter-spacing: 0;
+    }
+
+    .hero-copy p {
+      max-width: 760px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.12rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 10px 16px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .btn.primary { color: var(--deep); background: #bfdbfe; }
+    .btn.ghost { color: white; border-color: rgba(255, 255, 255, 0.44); }
+
+    .hero-visual {
+      display: grid;
+      grid-template-rows: auto 1fr;
+      gap: 14px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 253, 248, 0.94);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-visual img {
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .metric-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .metric {
+      min-height: 104px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .metric strong {
+      display: block;
+      color: var(--rose);
+      font-size: 1.6rem;
+      line-height: 1.1;
+    }
+
+    .metric span {
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    main { padding-bottom: 64px; }
+
+    section {
+      margin-top: 34px;
+      padding: 34px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 253, 248, 0.96);
+      box-shadow: 0 8px 24px rgba(21, 32, 51, 0.06);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--line);
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--deep);
+      font-size: clamp(1.55rem, 3vw, 2.35rem);
+      letter-spacing: 0;
+    }
+
+    .section-head p {
+      max-width: 600px;
+      margin: 0;
+      color: var(--muted);
+    }
+
+    h3 {
+      margin: 0 0 10px;
+      color: var(--rose);
+      font-size: 1.18rem;
+    }
+
+    .lead { color: #334155; font-size: 1.08rem; }
+
+    .concept-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .concept {
+      min-height: 218px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .concept:nth-child(1) { border-top: 5px solid var(--blue); }
+    .concept:nth-child(2) { border-top: 5px solid var(--teal); }
+    .concept:nth-child(3) { border-top: 5px solid var(--green); }
+    .concept:nth-child(4) { border-top: 5px solid var(--rose); }
+
+    .process {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .step {
+      min-height: 128px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .step b {
+      display: block;
+      color: var(--deep);
+      font-size: 1.02rem;
+    }
+
+    .step span { color: var(--muted); font-size: 0.9rem; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .video-wrap {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #0f172a;
+    }
+
+    video, iframe.video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: none;
+      background: #0f172a;
+    }
+
+    .audio-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .audio-card {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .audio-card audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .timeline { display: grid; gap: 12px; }
+
+    .time-item {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 18px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .time-item strong { color: var(--violet); font-size: 1.05rem; }
+
+    .lesson-table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .lesson-table th,
+    .lesson-table td {
+      padding: 14px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .lesson-table th { color: white; background: var(--deep); }
+    .lesson-table tr:last-child td { border-bottom: 0; }
+
+    .resource-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .resource {
+      display: flex;
+      min-height: 100%;
+      flex-direction: column;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .resource:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(21, 32, 51, 0.12);
+    }
+
+    .thumb {
+      display: grid;
+      min-height: 186px;
+      place-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      background: #f4f6f4;
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .thumb.symbol {
+      color: var(--deep);
+      font-size: 3rem;
+      font-weight: 900;
+    }
+
+    .resource-body {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      padding: 18px;
+    }
+
+    .tag {
+      align-self: flex-start;
+      margin-bottom: 10px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      color: var(--blue);
+      background: var(--soft-blue);
+      font-size: 0.82rem;
+      font-weight: 900;
+    }
+
+    .resource p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .resource-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: auto;
+    }
+
+    .mini-btn {
+      padding: 7px 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--deep);
+      background: #fff;
+      font-size: 0.9rem;
+      font-weight: 900;
+    }
+
+    .mini-btn:hover {
+      border-color: var(--blue);
+      background: var(--soft-blue);
+    }
+
+    .question-bank {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .q-card {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .q-card b { color: var(--rose); }
+
+    .source-list {
+      display: grid;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .source-list li {
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+    }
+
+    .source-list a {
+      color: var(--blue);
+      font-weight: 900;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      padding: 28px 0 44px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 980px) {
+      .hero, .two-col { grid-template-columns: 1fr; }
+      .concept-grid, .resource-grid, .question-bank { grid-template-columns: repeat(2, 1fr); }
+      .process { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 680px) {
+      .shell { width: min(100% - 20px, 1180px); }
+      .nav { align-items: flex-start; flex-direction: column; padding: 12px 0; }
+      .nav-links { justify-content: flex-start; }
+      .hero-copy, section { padding: 24px; }
+      .metric-grid, .concept-grid, .resource-grid, .question-bank, .process, .audio-grid { grid-template-columns: 1fr; }
+      .section-head, .time-item { display: block; }
+      .lesson-table { display: block; overflow-x: auto; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <nav class="shell nav" aria-label="主導覽">
+      <a class="brand" href="#top">臺北市麗山高中生物科｜林獻升老師製作</a>
+      <div class="nav-links">
+        <a href="#concept">核心概念</a>
+        <a href="#media">影音教材</a>
+        <a href="#lesson">教學流程</a>
+        <a href="#resources">素材庫</a>
+        <a href="#assessment">評量設計</a>
+      </div>
+    </nav>
+  </div>
+
+  <header id="top">
+    <div class="shell hero">
+      <div class="hero-copy">
+        <span class="eyebrow">2025 Nobel Prize in Physiology or Medicine</span>
+        <h1>2025諾貝爾生醫獎_免疫調節細胞</h1>
+        <p>這份教學網頁將資料夾內的學生版、教師版、資訊圖、影音、簡報與既有網頁整理為一套完整課程。主軸聚焦調節性 T 細胞（Treg）與 FOXP3 如何維持周邊免疫耐受，讓免疫系統不只會攻擊外敵，也懂得煞車、克制與辨識自身組織。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#media">播放影音教材</a>
+          <a class="btn ghost" href="#resources">開啟全部素材</a>
+        </div>
+      </div>
+      <aside class="hero-visual" aria-label="課程視覺摘要">
+        <img src="assets_教學網頁/免疫調節細胞資訊圖1.png" alt="免疫調節細胞資訊圖">
+        <div class="metric-grid">
+          <div class="metric"><strong>1995</strong><span>坂口志文提出具抑制功能的 Treg 細胞</span></div>
+          <div class="metric"><strong>2001</strong><span>Brunkow 與 Ramsdell 鎖定 Foxp3</span></div>
+          <div class="metric"><strong>2003</strong><span>證明 Foxp3 掌控 Treg 發育</span></div>
+          <div class="metric"><strong>3</strong><span>2025 生醫獎三位得主共同獲獎</span></div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section id="concept">
+      <div class="section-head">
+        <h2>核心概念地圖</h2>
+        <p>依學生版、教師版與官方資料，將 Treg/FOXP3 課程整理成高中生物可掌握的四個概念支點。</p>
+      </div>
+      <div class="concept-grid">
+        <article class="concept">
+          <h3>免疫系統需要煞車</h3>
+          <p>免疫系統的 T 細胞與 B 細胞能精準攻擊病原與異常細胞，但若缺乏調控，強大的攻擊力也可能造成自體免疫、過敏或慢性發炎。</p>
+        </article>
+        <article class="concept">
+          <h3>Treg 是維和部隊</h3>
+          <p>調節性 T 細胞不以攻擊為主，而是監督免疫反應，抑制過度活化的免疫細胞，協助維持周邊免疫耐受與組織和平。</p>
+        </article>
+        <article class="concept">
+          <h3>FOXP3 是主控開關</h3>
+          <p>FOXP3 是決定 Treg 細胞命運與功能的關鍵轉錄因子。FOXP3 突變會破壞 Treg 功能，導致 IPEX 等嚴重自體免疫疾病。</p>
+        </article>
+        <article class="concept">
+          <h3>疾病中的雙面刃</h3>
+          <p>Treg 不足會讓免疫煞車失靈；但腫瘤也可能招募 Treg 建立免疫抑制微環境，讓胞毒 T 細胞與 NK 細胞無法有效攻擊癌細胞。</p>
+        </article>
+      </div>
+      <div class="process" aria-label="Treg 與 FOXP3 免疫平衡流程">
+        <div class="step"><b>1. T 細胞發育</b><span>胸腺中建立中央耐受，但仍可能有自體反應細胞逃逸。</span></div>
+        <div class="step"><b>2. Treg 分化</b><span>外周免疫系統需要主動抑制機制來維持平衡。</span></div>
+        <div class="step"><b>3. FOXP3 啟動</b><span>FOXP3 程式化 T 細胞成為具抑制功能的 Treg。</span></div>
+        <div class="step"><b>4. 抑制反應</b><span>Treg 透過細胞激素、接觸依賴機制與代謝競爭抑制免疫過度活化。</span></div>
+        <div class="step"><b>5. 臨床調控</b><span>自體免疫與移植需增強 Treg；癌症治療常需解除 Treg 抑制。</span></div>
+      </div>
+    </section>
+
+    <section id="media">
+      <div class="section-head">
+        <h2>原始影片與語音教材</h2>
+        <p>影音素材可作為課程導入、學生自學或課後複習；本頁直接連結資料夾內原始檔案。</p>
+      </div>
+      <div class="two-col">
+        <div class="video-wrap">
+          <iframe class="video-frame" src="https://drive.google.com/file/d/1P4tAxBtX9rwhIiEvquknUkEaenO1FT0P/preview" allow="autoplay"></iframe>
+        </div>
+        <div>
+          <h3>導入提問</h3>
+          <p class="lead">如果免疫系統是一支軍隊，誰負責在戰爭結束後下令停火？誰阻止它誤傷自己的身體？</p>
+          <p>建議先複習三道防線與 T 細胞兵種，再用「維和部隊」比喻導入 Treg。接著追問：Treg 是怎麼被指定成煞車細胞？如果煞車壞掉，或煞車被腫瘤挾持，會發生什麼事？</p>
+          <div class="resource-actions">
+            <a class="mini-btn" href="https://drive.google.com/file/d/1P4tAxBtX9rwhIiEvquknUkEaenO1FT0P/view?usp=sharing">學生版 MP4</a>
+            <a class="mini-btn" href="https://drive.google.com/file/d/1ar98SjMadm0u03jGsooES12OTeRZ9BJ3/view?usp=sharing">教師版 MP4</a>
+          </div>
+        </div>
+      </div>
+      <div class="audio-grid">
+        <article class="audio-card">
+          <h3>學生版語音</h3>
+          <p>以 Treg、FoxP3、自體免疫與癌症的動態平衡作為學生自學導覽。</p>
+          <iframe src="https://drive.google.com/file/d/1kCM1hLB62Et--Tn7i9uMqRFysDgTVmoa/preview" width="100%" height="80" style="border:none; border-radius:8px; background:#fff;"></iframe>
+        </article>
+        <article class="audio-card">
+          <h3>教師版語音</h3>
+          <p>較深入說明 Treg 維和部隊與 Foxp3 總司令如何讓免疫系統學會和平共處。</p>
+          <iframe src="https://drive.google.com/file/d/1bfVKgTo6vvocQAQEfPYR-D9c8qj2R4_2/preview" width="100%" height="80" style="border:none; border-radius:8px; background:#fff;"></iframe>
+        </article>
+      </div>
+    </section>
+
+    <section id="lesson">
+      <div class="section-head">
+        <h2>建議教學流程</h2>
+        <p>可作為免疫單元延伸、選修生物人體防禦系統補充，或探究與實作中的近代生醫科技案例。</p>
+      </div>
+      <table class="lesson-table">
+        <thead>
+          <tr>
+            <th>階段</th>
+            <th>教學活動</th>
+            <th>搭配素材</th>
+            <th>學習重點</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>課前預習</td>
+            <td>閱讀學生版學習單前半，圈出輔助 T 細胞、胞毒 T 細胞與 Treg 的功能差異。</td>
+            <td>學生版 PDF / DOCX、資訊圖</td>
+            <td>三道防線、T 細胞分工、免疫調節需求。</td>
+          </tr>
+          <tr>
+            <td>影片導入</td>
+            <td>播放「免疫系統的秘密維和部隊」，請學生回答 Treg 為何不是弱化免疫，而是讓免疫更精準。</td>
+            <td>MP4 影片、MP3/M4A 語音</td>
+            <td>免疫平衡、周邊耐受、過度免疫的風險。</td>
+          </tr>
+          <tr>
+            <td>機制建構</td>
+            <td>用簡報說明 CD25、Treg、FOXP3、IPEX、Scurfy 小鼠與 Treg 抑制機制。</td>
+            <td>學生版與教師版教學簡報</td>
+            <td>轉錄因子、細胞命運、基因突變與疾病表現。</td>
+          </tr>
+          <tr>
+            <td>科學史討論</td>
+            <td>比較抑制性 T 細胞概念的興衰、中央耐受的限制，以及坂口志文如何建立更嚴謹的證據。</td>
+            <td>教師版文章、課程導入簡報</td>
+            <td>科學典範轉移、可重複性、分子標記的重要性。</td>
+          </tr>
+          <tr>
+            <td>應用與評量</td>
+            <td>討論增強 Treg 與抑制 Treg 的相反治療策略，並完成素養討論題。</td>
+            <td>評量討論題、官方參考資料</td>
+            <td>自體免疫、移植耐受、癌症免疫治療、風險判斷。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>科學故事時間線</h2>
+        <p>把教師版深度文章與官方新聞稿的關鍵事件濃縮成課堂可投影的敘事線。</p>
+      </div>
+      <div class="timeline">
+        <div class="time-item"><strong>1970s</strong><span>抑制性 T 細胞概念提出，但因缺乏可靠分子標記與可重複證據，後來陷入低潮。</span></div>
+        <div class="time-item"><strong>1980s</strong><span>中央耐受理論確立，胸腺負向選擇解釋多數自體反應 T 細胞如何被清除。</span></div>
+        <div class="time-item"><strong>1995</strong><span>坂口志文以 CD25 等標記分離出具抑制功能的 T 細胞，重建周邊耐受研究的可信證據。</span></div>
+        <div class="time-item"><strong>2001</strong><span>Mary Brunkow 與 Fred Ramsdell 研究 Scurfy 小鼠，發現 Foxp3 突變造成嚴重免疫失調；人類 FOXP3 突變與 IPEX 症候群相連。</span></div>
+        <div class="time-item"><strong>2003</strong><span>坂口志文進一步證明 Foxp3 控制調節性 T 細胞的發育，串聯細胞發現與基因機制。</span></div>
+        <div class="time-item"><strong>2025</strong><span>Brunkow、Ramsdell、Sakaguchi 因周邊免疫耐受相關發現獲得諾貝爾生理學或醫學獎。</span></div>
+      </div>
+    </section>
+
+    <section id="resources">
+      <div class="section-head">
+        <h2>完整教學素材庫</h2>
+        <p>所有連結皆指向原資料夾內檔案；PDF 可直接預覽，DOCX/PPTX 適合下載後編修。</p>
+      </div>
+      <div class="resource-grid">
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/12ciAIgjz1P1GxYedelTjgPWkFvwrAH4r/view?usp=sharing"><img src="assets_教學網頁/學生版__2025諾貝爾生醫獎_調節性T細胞_學生版 .jpg" alt="學生版學習單預覽"></a>
+          <div class="resource-body">
+            <span class="tag">學生版學習單</span>
+            <h3>調節性 T 細胞學生版</h3>
+            <p>含免疫大軍比喻、Treg 發現、FOXP3、IPEX、疾病雙面刃與深度討論題。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/12ciAIgjz1P1GxYedelTjgPWkFvwrAH4r/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1iCBW-EQsnKK_bCqdICX9JpOguiQGJtrp/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1T_vnivMO9ptB4OPSaycdVJAPQ9sPXngh/view?usp=sharing"><img src="assets_教學網頁/教師版__2025諾貝爾生醫獎_調節性T細胞_教師版.jpg" alt="教師版文章預覽"></a>
+          <div class="resource-body">
+            <span class="tag">教師版文章</span>
+            <h3>調節與克制：Treg 與 FOXP3</h3>
+            <p>深入整理免疫學典範轉移、抑制性 T 細胞歷史、中央耐受限制與臨床應用。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1T_vnivMO9ptB4OPSaycdVJAPQ9sPXngh/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1N-DrjV9fBkE2EYJKY93Z9UfI-nz9_I_C/view?usp=sharing">DOCX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1Nqcx9MdFNL-Tdh9gOdUGgsiS3NMKTI2A/view?usp=sharing"><img src="assets_教學網頁/免疫調節細胞資訊圖1.png" alt="免疫調節細胞資訊圖 1"></a>
+          <div class="resource-body">
+            <span class="tag">資訊圖</span>
+            <h3>免疫調節細胞資訊圖 1</h3>
+            <p>可作為課堂投影、首頁主視覺或學生預習圖說。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1Nqcx9MdFNL-Tdh9gOdUGgsiS3NMKTI2A/view?usp=sharing">PNG</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/14H7Zxani3PZMfUQlalZuLoGa0ZvLQnBb/view?usp=sharing"><img src="assets_教學網頁/免疫調節細胞資訊圖2.png" alt="免疫調節細胞資訊圖 2"></a>
+          <div class="resource-body">
+            <span class="tag">資訊圖</span>
+            <h3>免疫調節細胞資訊圖 2</h3>
+            <p>補充 Treg、FoxP3 與免疫平衡脈絡，適合搭配簡報講解。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/14H7Zxani3PZMfUQlalZuLoGa0ZvLQnBb/view?usp=sharing">PNG</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1fBjJfmgFJ8ZdBYSdWa8_4fUEIIwj7RQw/view?usp=sharing"><img src="assets_教學網頁/學生版__簡報__調節性T細胞：免疫系統的和平使者_簡報Skywork.jpg" alt="和平使者簡報預覽"></a>
+          <div class="resource-body">
+            <span class="tag">學生版簡報</span>
+            <h3>免疫系統的和平使者</h3>
+            <p>完整介紹 Treg 作為免疫和平使者的功能與疾病連結。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1fBjJfmgFJ8ZdBYSdWa8_4fUEIIwj7RQw/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/17ZN5RcMzlon65Y6VPe17dyy-eNdZLK4V/view?usp=sharing">PPTX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1jA8yR7W3LuRxQSiT2Hr-UtfrOa9dXiMT/view?usp=sharing"><img src="assets_教學網頁/學生版__簡報__2025諾貝爾生醫獎：Treg與FOXP3的免疫平衡密碼_Kimi.jpg" alt="Treg 與 FOXP3 簡報預覽"></a>
+          <div class="resource-body">
+            <span class="tag">學生版簡報</span>
+            <h3>Treg 與 FOXP3 的免疫平衡密碼</h3>
+            <p>以章節式方式呈現免疫大軍、FOXP3、煞車失靈、癌症利用與未來療法。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1jA8yR7W3LuRxQSiT2Hr-UtfrOa9dXiMT/view?usp=sharing">PDF</a><a class="mini-btn" href="https://drive.google.com/file/d/1CXHED1Fo8ZIJ8P23Y_sL1n4-XsTbnaen/view?usp=sharing">PPTX</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1lHfcbXnOsVfuIH1uV2yme5gurwTGuEe1/view?usp=sharing"><img src="assets_教學網頁/學生版__簡報__2025諾貝爾生醫獎學生版學習單簡報LM.jpg" alt="學生版學習單簡報預覽"></a>
+          <div class="resource-body">
+            <span class="tag">學生版簡報</span>
+            <h3>學生版學習單簡報 LM</h3>
+            <p>可搭配學生版學習單使用，適合作為課堂互動與檢核簡報。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1lHfcbXnOsVfuIH1uV2yme5gurwTGuEe1/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1HolWDDsuMYX0KQMkzj78v0sXiCte9R8t/view?usp=sharing"><img src="assets_教學網頁/教師版__簡報__課程導入：2025 諾貝爾生醫獎與免疫學典範轉移.jpg" alt="課程導入簡報預覽"></a>
+          <div class="resource-body">
+            <span class="tag">教師版簡報</span>
+            <h3>課程導入：免疫學典範轉移</h3>
+            <p>教師導入用，聚焦抑制性 T 細胞興衰、中央耐受限制與周邊耐受需求。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1HolWDDsuMYX0KQMkzj78v0sXiCte9R8t/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1aaD4h9TF103xP_mUbUZN1dGsSb12J7n_/view?usp=sharing"><img src="assets_教學網頁/教師版__簡報__2025諾貝爾生醫獎教學簡報(筆記風格).jpg" alt="教師版筆記風格簡報預覽"></a>
+          <div class="resource-body">
+            <span class="tag">教師版簡報</span>
+            <h3>教學簡報筆記風格</h3>
+            <p>適合教師投影與學生課後複習，版面偏向重點整理。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1aaD4h9TF103xP_mUbUZN1dGsSb12J7n_/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1q_v8-Zx1b-YEmNOn9pDvLBy_Y5Mm3uAI/view?usp=sharing"><img src="assets_教學網頁/學生版__網頁__2025諾貝爾生醫獎_調節性T細胞_學生版.jpg" alt="既有學生版網頁預覽"></a>
+          <div class="resource-body">
+            <span class="tag">既有網頁</span>
+            <h3>學生版既有網頁</h3>
+            <p>保留原本學生閱讀版，可作為本整合頁之外的完整文字閱讀入口。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1q_v8-Zx1b-YEmNOn9pDvLBy_Y5Mm3uAI/view?usp=sharing">HTML</a><a class="mini-btn" href="https://drive.google.com/file/d/1JiYN8ygGzgu5hR9dhAMF2aZ7V9Gda35u/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb" href="https://drive.google.com/file/d/1CstP_OuxVK3YO1SKKrqgWiytaUo57KFP/view?usp=sharing"><img src="assets_教學網頁/教師版__網頁__2025諾貝爾生醫獎_免疫調節細胞Treg 與 FoxP3基因(網頁版).jpg" alt="既有教師版網頁預覽"></a>
+          <div class="resource-body">
+            <span class="tag">既有網頁</span>
+            <h3>教師版既有網頁</h3>
+            <p>教師深度文章網頁版，適合備課、補充閱讀與課程發表使用。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1CstP_OuxVK3YO1SKKrqgWiytaUo57KFP/view?usp=sharing">HTML</a><a class="mini-btn" href="https://drive.google.com/file/d/1N8huZYls0p8Now6zOCJGdQqd5RI-DFc4/view?usp=sharing">PDF</a></div>
+          </div>
+        </article>
+        <article class="resource">
+          <a class="thumb symbol" href="https://drive.google.com/file/d/1P4tAxBtX9rwhIiEvquknUkEaenO1FT0P/view?usp=sharing">MP4</a>
+          <div class="resource-body">
+            <span class="tag">影片</span>
+            <h3>免疫系統的秘密維和部隊</h3>
+            <p>學生版影片，可離線播放，用於課程導入或自學複習。</p>
+            <div class="resource-actions"><a class="mini-btn" href="https://drive.google.com/file/d/1P4tAxBtX9rwhIiEvquknUkEaenO1FT0P/view?usp=sharing">MP4</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="assessment">
+      <div class="section-head">
+        <h2>評量與討論題設計</h2>
+        <p>測驗資料夾目前未見獨立考卷檔；此處依學生版與教師版內容整理可直接使用的課堂評量方向。</p>
+      </div>
+      <div class="question-bank">
+        <article class="q-card">
+          <h3>基礎概念題</h3>
+          <p><b>題目方向：</b>比較輔助 T 細胞、胞毒 T 細胞與 Treg 細胞在免疫反應中的角色。</p>
+        </article>
+        <article class="q-card">
+          <h3>機制推論題</h3>
+          <p><b>題目方向：</b>若 FOXP3 發生失去功能突變，推測 Treg 數量、免疫耐受與自體免疫症狀會如何改變。</p>
+        </article>
+        <article class="q-card">
+          <h3>疾病應用題</h3>
+          <p><b>題目方向：</b>解釋為什麼自體免疫疾病希望增強 Treg，而癌症治療可能希望削弱腫瘤中的 Treg。</p>
+        </article>
+        <article class="q-card">
+          <h3>科學史題</h3>
+          <p><b>題目方向：</b>抑制性 T 細胞概念曾經衰落，這對科學證據、可重複性與分子標記有何啟示？</p>
+        </article>
+        <article class="q-card">
+          <h3>資料判讀題</h3>
+          <p><b>題目方向：</b>給定腫瘤組織中 Treg 比例與胞毒 T 細胞活性資料，判斷腫瘤是否形成免疫抑制微環境。</p>
+        </article>
+        <article class="q-card">
+          <h3>倫理討論題</h3>
+          <p><b>題目方向：</b>Treg 細胞療法若能降低器官移植排斥，可能帶來哪些治療利益、風險與公平性問題？</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>外部參考來源</h2>
+        <p>本頁主要根據資料夾內文件整理；以下列出已查核的諾貝爾官方來源，方便教師備課與學生延伸閱讀。</p>
+      </div>
+      <ul class="source-list">
+        <li><a href="https://www.nobelprize.org/prizes/medicine/2025/summary/">The Nobel Prize in Physiology or Medicine 2025</a>：官方得主與獲獎理由總覽。</li>
+        <li><a href="https://www.nobelprize.org/prizes/medicine/2025/press-release/">Press release: The Nobel Prize in Physiology or Medicine 2025</a>：官方新聞稿，說明 regulatory T cells、Foxp3、IPEX 與周邊免疫耐受。</li>
+        <li><a href="https://www.nobelprize.org/prizes/medicine/2025/advanced-information/">Advanced information</a>：官方科學背景資料，適合教師進一步備課。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell">臺北市麗山高中生物科 林獻升老師製作｜2025諾貝爾生醫獎_免疫調節細胞 教學網頁</div>
+  </footer>
+</body>
+</html>
